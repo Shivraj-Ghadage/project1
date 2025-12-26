@@ -1,0 +1,41 @@
+{
+  "banner1": [
+    { "img": "/images/banner1/img1.png" },
+    { "img": "/images/banner1/img2.png" },
+    { "img": "/images/banner1/img3.png" },
+    { "img": "/images/banner1/img4.png" }
+
+  ],
+
+  "banner2": [
+    { "title": "Get Flat 1% Gold Coins", "sub": "On every Paytm UPI Transaction", "img": "/images/banner2/img1.png" },
+    { "title": "Get up to ₹500", "sub": "Mobikwik UPI Cashback", "img": "/images/banner2/img2.png" },
+    { "title": "Get up to ₹300", "sub": "Paytm UPI Cashback", "img": "/images/banner2/img3.png" }
+  ],
+
+  "For Our body parts": [
+    { "title": "Liver Care", "img": "/images/For Our body parts/Liver Care.jpg" },
+    { "title": "Cardiac Care", "img": "/images/For Our body parts/Cardiac Care.jpg" },
+    { "title": "Hair Loss", "img": "/images/For Our body parts/Hair Loss.jpg" },
+    { "title": "Kidney Care", "img": "/images/For Our body parts/Kidney Care.jpg" },
+    { "title": "Urinary Care", "img": "/images/For Our body parts/Urinary Care.jpg" },
+    { "title": "Ear Condition", "img": "/images/For Our body parts/Ear Condition.jpg" }
+  ],
+
+  "Common Health Issues": [
+    { "title": "Bacterial Infections", "img": "/images/Common Health Issues/Bacterial Infection.png" },
+    { "title": "Cough & Cold", "img": "/images/Common Health Issues/Cough and cold.png" },
+    { "title": "Dandruff", "img": "/images/Common Health Issues/Dandruff.png" },
+    { "title": "Diabetes", "img": "/images/Common Health Issues/Diabetes.png" },
+    { "title": "Diarrhoea", "img": "/images/Common Health Issues/Diarrhoea.png" },
+    { "title": "Digestion", "img": "/images/Common Health Issues/Digestion.png" }
+  ],
+
+  "Shop By Category": [
+    { "title": "Personal Care", "img": "/images/Shop By Category/Personal care.png" },
+    { "title": "Fitness", "img": "/images/Shop By Category/Fitness.png" },
+    { "title": "Ayurveda", "img": "/images/Shop By Category/Ayurveda.png" },
+    { "title": "Devices", "img": "/images/Shop By Category/Devices.png" },
+    { "title": "Homeopathy", "img": "/images/Shop By Category/Homeopathy.png" }
+  ]
+}

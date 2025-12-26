@@ -1,0 +1,29 @@
+.home{padding:15px;font-family:Arial;}
+
+.top-info-box{
+  display:flex;justify-content:space-between;gap:15px;
+}
+.top-info-box div{background:#f7fdfc;padding:15px;border-radius:10px;width:33%;}
+.top-info-box button{background:#11c29b;border:none;color:#fff;padding:10px 15px;
+border-radius:5px;margin-top:10px;font-weight:bold;}
+
+.banner-section{margin:15px 0;}
+.banner-img{width:100%;border-radius:15px;margin-bottom:10px;}
+
+.grid-list{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:15px;
+}
+.grid-card img{width:110px;border-radius:10px;}
+.grid-card{text-align:center;font-size:14px;}
+
+.category-slider{display:flex;gap:15px;overflow-x:auto;padding-bottom:10px;}
+.cat-card img{width:140px;border-radius:10px;}
+.cat-card{text-align:center;}
+
+.member-card{
+  background:#f9e6ff;padding:20px;border-radius:12px;margin-top:20px;text-align:center;
+}
+.member-card button{
+  background:#11c29b;color:#fff;padding:10px 25px;border-radius:8px;border:none;font-size:15px;
+}
+.view-all{float:right;color:#00bfa5;font-size:14px;cursor:pointer;}
